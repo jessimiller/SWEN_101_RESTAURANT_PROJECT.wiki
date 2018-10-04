@@ -1,0 +1,1 @@
+Welcome to the SWEN_101_RESTAURANT_PROJECT wiki!
