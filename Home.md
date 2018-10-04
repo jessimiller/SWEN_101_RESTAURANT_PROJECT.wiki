@@ -1,1 +1,1 @@
-Welcome to the SWEN_101_RESTAURANT_PROJECT wiki!
+Welcome to the DinerKlub wiki!
